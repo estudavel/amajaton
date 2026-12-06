@@ -1,0 +1,28 @@
+{
+  "name": "amajaton-atacado",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3200",
+    "build": "vite build",
+    "build:portable": "vite build --mode portable",
+    "preview": "vite preview",
+    "test": "playwright test",
+    "test:production": "AMAJATON_TEST_MODE=production playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "5.3.1",
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "lucide-react": "1.88.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "axe-core": "4.14.1",
+    "vite": "8.4.1",
+    "vite-plugin-singlefile": "2.3.4"
+  }
+}
