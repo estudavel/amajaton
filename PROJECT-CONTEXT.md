@@ -2,7 +2,7 @@
 
 - Marca Amajaton, fabricante de jeans feminino para o atacado.
 - Etapa de revisão. A direção Etiqueta Bordada, o wordmark tipográfico e a paleta constam como proposta para aprovação em [DESIGN-DNA.md](DESIGN-DNA.md).
-- A entrega inclui Home, catálogo de 12 shorts com filtros, Sobre e contato direto pelo WhatsApp provisório `+55 81 99487-7197`.
+- A entrega inclui Home, catálogo de 12 shorts com filtros, Sobre e contato direto pelo WhatsApp `+55 81 99796-5045`.
 - O catálogo usa as fotos do acervo fornecido e nomes descritivos com referências provisórias. O acervo publicado no protótipo contém apenas shorts.
 - A seleção permanece no navegador e gera uma mensagem com referência e nome de cada modelo. A confirmação de disponibilidade, grade e condições acontece na conversa.
 - O código fica no checkout `work`. O build padrão tem rotas de navegador e o HTML autônomo usa rotas com hash e incorpora fotos e fontes.

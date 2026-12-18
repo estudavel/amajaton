@@ -23,7 +23,7 @@ test('filtra, seleciona dois modelos e prepara o pedido no WhatsApp', async ({ p
   const send = dialog.getByRole('link', { name: 'Enviar seleção pelo WhatsApp' })
   const url = new URL(await send.getAttribute('href'))
   expect(url.origin).toBe('https://wa.me')
-  expect(url.pathname).toBe('/5581994877197')
+  expect(url.pathname).toBe('/5581997965045')
   expect(url.searchParams.get('text')).toMatch(/AJ-01 \| Short Corações Rubi\n- AJ-04 \| Short Azul Claro/)
   expect(url.searchParams.get('text')).toContain('disponibilidade, a grade e as condições de atacado')
 
@@ -63,7 +63,7 @@ test('navega por teclado, mantém o foco no painel e restaura o foco ao fechar',
   await expect(trigger).toBeFocused()
 })
 
-test('abre Sobre e envia o contato geral ao número provisório', async ({ page }) => {
+test('abre Sobre e envia o contato geral ao número configurado', async ({ page }) => {
   await page.goto('/')
   const mainNav = page.getByRole('navigation', { name: 'Navegação principal' })
   await mainNav.getByRole('link', { name: 'Sobre' }).click()
@@ -71,7 +71,7 @@ test('abre Sobre e envia o contato geral ao número provisório', async ({ page 
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(/Feito para sairdo básico\./)
   await expect(page.getByRole('main')).toBeFocused()
   const url = new URL(await contact(page).getAttribute('href'))
-  expect(url.pathname).toBe('/5581994877197')
+  expect(url.pathname).toBe('/5581997965045')
   expect(url.searchParams.get('text')).toContain('jeans feminino no atacado')
   await expect(page.getByRole('link', { name: 'Falar no WhatsApp' })).toHaveAttribute('href', url.href)
 })

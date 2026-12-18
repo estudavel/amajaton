@@ -26,7 +26,7 @@ export const products = [
   { id: 'AJ-12', name: 'Short Grafite Liso', kind: 'lisos', wash: 'Grafite', image: grafiteLiso, alt: 'Short grafite liso com botão dourado e costuras aparentes' },
 ]
 
-const phone = '5581994877197'
+const phone = '5581997965045'
 const contactMessage = 'Olá, Amajaton! Gostaria de saber mais sobre o jeans feminino no atacado.'
 
 export function whatsappLink(selection = []) {
